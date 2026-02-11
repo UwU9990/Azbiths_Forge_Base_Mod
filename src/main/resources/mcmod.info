@@ -1,0 +1,16 @@
+[
+{
+  "modid": "basemod",
+  "name": "Azbith's Base Mod",
+  "description": "My example mod, making it easier for me to use my base packages, net.azbith.modid!",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["ExampleDude, Azbith"],
+  "credits": "The Forge and FML guys, for making this example",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
